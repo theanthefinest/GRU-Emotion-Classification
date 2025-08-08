@@ -1,4 +1,3 @@
-# standalone_emotion_classifier.py
 import torch
 import torch.nn as nn
 from transformers import AutoTokenizer

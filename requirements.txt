@@ -1,0 +1,4 @@
+pip install --upgrade pip
+torch==2.1.2
+transformers==4.36.2
+datasets==2.14.4
