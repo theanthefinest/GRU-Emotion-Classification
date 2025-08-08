@@ -1,0 +1,6 @@
+configureation.ini
+*.ini
+*.venv
+
+*GRU/trainer/model/*.pth
+*.pth
